@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: users
+server:
+  port: 8082
+
+dep:
+  integration:
+    baseUrl: "https://fakestoreapi.com"
+
+aws:
+  s3:
+    bucket: hodrics-store-bucket-001
+  integration:
+    region: us-east-1
